@@ -1,0 +1,7 @@
+[package]
+name = "registro_vecinos"
+version = "0.0.1"
+edition = "2024"  # Actualizamos a la edición 2024
+
+[addresses]
+registro_vecinos = "0x0"
